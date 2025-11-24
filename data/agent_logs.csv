@@ -1,0 +1,10 @@
+timestamp,input,output,latency_seconds,tool_used,error_flag
+2025-11-24T14:11:10.439314,Hola,¡Hola! Soy el asistente de Tienda Urbana. ¿En qué puedo ayudarte?,0.5,General,0
+2025-11-24T14:26:10.439314,¿Tienen zapatillas Nike?,"Sí, según el catálogo tenemos Nike Air Force 1 en stock. Precio: $89.990.",2.1,RAG (Consulta),0
+2025-11-24T14:41:10.439314,Quiero devolver una polera,"Para devoluciones, tienes 30 días con la boleta. ¿Quieres que redacte un correo a soporte?",1.8,RAG (Consulta),0
+2025-11-24T14:56:10.439314,"Redacta un correo de reclamo, mi mail es juan@gmail.com","Asunto: Reclamo - Pedido Tienda Urbana
+Estimados...
+(Contacto: [EMAIL_PROTEGIDO])",4.5,Escritura (Email),0
+2025-11-24T15:11:10.439314,¿Tienen stock de gorros?,"Buscando en catálogo... Sí, tenemos Beanies negros y grises.",2.3,RAG (Consulta),0
+2025-11-24T15:26:10.439314,Gracias,¡De nada! Vuelve pronto.,0.4,General,0
+2025-11-24T15:41:10.439314,Error de prueba,Ocurrió un error interno.,0.1,General,1
